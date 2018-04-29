@@ -2,15 +2,15 @@
 
 //all category
 
-link scheme:http://localhost/shops/categories/get_all_categories
+link scheme:http://men3m.com/shops/categories/get_all_categories
 
 //master category
 
-link scheme:http://localhost/shops/categories/get_master_categories
+link scheme:http://men3m.com/shops/categories/get_master_categories
 
 //get all sub category of category
 
-link scheme:http://localhost/shops/categories/getsub_categ_ofcategory/2
+link scheme:http://men3m.com/shops/categories/getsub_categ_ofcategory/2
 
 ***
 ## add category
