@@ -41,6 +41,17 @@ method:get
 
 parameters: no parameters required -- * required login
 
+*** 
+## get shop details
+link:http://men3m.com/shops/get_shop_details/5
+
+
+method:get
+
+
+[*] use this link + use get_products_by_shop to get all products at shop
+to get all the shop
+
 ***
 
 ## fast login
