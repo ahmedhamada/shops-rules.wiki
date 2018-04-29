@@ -43,7 +43,7 @@ parameters: no parameters required -- * required login
 
 *** 
 ## get shop details
-link:http://men3m.com/shops/get_shop_details/5
+link:http://men3m.com/shops/users/get_shop_details/5
 
 
 method:get
